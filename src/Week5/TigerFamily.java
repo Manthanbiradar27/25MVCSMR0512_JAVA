@@ -1,34 +1,35 @@
 package Week5;
 
 class Sherni {
+
     void eatingGame() {
-        System.out.println("Sherni Won");
+        System.out.println("Sherni won");
+    }
+
+}
+
+class PuliBidda extends Sherni {
+    void eatingGame() {
+        System.out.println("PuliBidda won");
     }
 }
 
-class Sherubeta extends Sherni {
-    @Override
+class PuliChinnaBidda extends PuliBidda {
     void eatingGame() {
-        System.out.println("Sherubeta Won");
+        System.out.println("PuliChinnaBidda won");
     }
 
-    static class Sherubeta2 extends Sherubeta {
-        @Override
-        void eatingGame() {
-            System.out.println("Sherubeta2 Won");
-        }
-    }
-
-    void ludogame() {
-        System.out.println("Sherubeta2 won the game");
+    void ludoGame() {
+        System.out.println("PuliChinnaBidda ludo won");
     }
 }
+
 
 public class TigerFamily {
     public static void main(String[] args) {
 
-        Sherni obj = new Sherubeta.Sherubeta2();
-
+        Sherni obj = new PuliChinnaBidda();
         obj.eatingGame();
+
     }
 }
